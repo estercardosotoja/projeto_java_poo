@@ -1,5 +1,5 @@
 package escola;
-public class Pessoa {
+public abstract class Pessoa {
 
     protected String nome;
     protected int idade;
@@ -41,4 +41,6 @@ public class Pessoa {
         System.out.println("Idade: " + idade);
         System.out.println("CPF: " + cpf);
     }
+    
+    public abstract void trabalhar();
 }
