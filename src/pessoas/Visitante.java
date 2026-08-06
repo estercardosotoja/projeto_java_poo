@@ -1,4 +1,6 @@
-package escola;
+package pessoas;
+
+import pessoas.Pessoa;
 
 public final class Visitante extends Pessoa {
 

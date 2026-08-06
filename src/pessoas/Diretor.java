@@ -1,4 +1,6 @@
-package escola;
+package pessoas;
+
+import pessoas.Professor;
 
 public class Diretor extends Professor {
 

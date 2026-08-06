@@ -1,4 +1,7 @@
-package escola;
+package pessoas;
+
+import recursos.Boletim;
+import pessoas.Pessoa;
 
 public class Aluno extends Pessoa {
 

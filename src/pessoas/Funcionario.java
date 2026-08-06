@@ -1,4 +1,6 @@
-package escola;
+package pessoas;
+
+import pessoas.Pessoa;
 
 public class Funcionario extends Pessoa {
 

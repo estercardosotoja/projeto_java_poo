@@ -1,4 +1,4 @@
-package escola;
+package recursos;
 
 public class Boletim {
 
