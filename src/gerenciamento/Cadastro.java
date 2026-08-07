@@ -1,35 +1,31 @@
 package gerenciamento;
 
+import java.util.ArrayList;
 import pessoas.Aluno;
 
 public class Cadastro {
-
-    private Aluno[] alunos;
-    private int quantidade;
-
-    public Cadastro() {
-        alunos = new Aluno[10];
-        quantidade = 0;
+    public ArrayList<Aluno> alunos;
+    
+    public Cadastro(){
+        this.alunos = new ArrayList<>();
     }
-
-    public void adicionarAluno(Aluno aluno) {
-
-        if (quantidade < alunos.length) {
-            alunos[quantidade] = aluno;
-            quantidade++;
-        } else {
-            System.out.println("Cadastro cheio.");
-        }
-
+    public void cadastroAluno(Aluno novoAluno){
+        this.alunos.add(novoAluno);
     }
-
+    public void removerAluno(Aluno removerAluno){
+        this.alunos.add(removerAluno);
+    }
+    
     public void listarAlunos() {
-
-        for (int i = 0; i < quantidade; i++) {
-            alunos[i].apresentar();
-            System.out.println("-------------------");
+        if (this.alunos.isEmpty()){
+            System.out.println("Não há alunos cadastrados!");
+            return ;
+        } else {
+            for (Aluno aluno: alunos){
+                aluno.apresentar();
+                System.out.println(" ---------------- ");
+            }
         }
-
     }
-
+    
 }
